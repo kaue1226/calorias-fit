@@ -460,15 +460,13 @@ Os nomes podem mudar durante a implementação, mas as responsabilidades devem c
 - APK release é produzido e instala em aparelho Android compatível.
 - Erros de entrada não encerram o aplicativo nem gravam registros inválidos.
 
-## 10. Decisões de produto a confirmar antes de codificar a parte final
+## 10. Decisões confirmadas
 
-Estas escolhas podem ser configuradas durante o projeto, mas precisam ficar explícitas:
-
-1. O primeiro lançamento será somente Android ou também precisa de iPhone depois?
-2. A ofensiva deve contar treinos planejados cumpridos (recomendado) ou qualquer atividade física registrada?
-3. Para estimar calorias, a pessoa aceita cadastrar peso corporal opcional ou prefere estimativa genérica por atividade?
-4. O catálogo inicial de alimentos deve ser pequeno e editável, ou o usuário fornecerá uma lista própria?
-5. Qual estilo visual inicial: energético/colorido, minimalista ou escuro?
+1. A primeira entrega é Android em APK; iOS fica fora do escopo atual.
+2. A ofensiva usa uma meta semanal flexível de 1 a 7 dias ativos, contando dias distintos com cardio ou treino.
+3. Peso corporal é opcional para estimar gasto e o valor final pode ser substituído manualmente ou pelo relógio.
+4. O catálogo é próprio e local, com 111 estimativas iniciais; cadastro manual e ajuste continuam disponíveis.
+5. O visual é minimalista, com temas claro/escuro/sistema e gamificação original, sem copiar a identidade do Duolingo.
 
 ## 11. Riscos e decisões para manter simples
 

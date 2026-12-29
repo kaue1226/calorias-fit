@@ -155,3 +155,9 @@
 - Autor local do repositório definido como Kaue Padilha, `kaue1226@users.noreply.github.com`.
 - Próximos passos: commit inicial, push de `main` e confirmar remoto.
 - Commit inicial `1cdea0d` foi enviado com sucesso para `origin/main`; branch local acompanha `origin/main`.
+
+## Revisão de documentação — 2026-12-29
+- `PLANO_CALORIASFIT.md` cobre visão, requisitos, navegação, stack, arquitetura, schema SQLite, fluxos, fases, critérios de aceite e riscos. Atualizada a seção de decisões para registrar as escolhas já confirmadas em vez de perguntas pendentes.
+- `README.md` explica recursos, dependências, execução e geração do APK.
+- Este arquivo mantém o histórico em ordem cronológica; para o estado atual vale a seção mais recente, que substitui decisões anteriores (em especial, catálogo local em lugar de API externa).
+- Mudança documental será enviada para `origin/main`.
