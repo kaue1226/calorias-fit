@@ -154,3 +154,4 @@
 - README criado e 33 arquivos de projeto staged. `android/local.properties`, build/, `.dart_tool/` e ferramentas não entram no commit.
 - Autor local do repositório definido como Kaue Padilha, `kaue1226@users.noreply.github.com`.
 - Próximos passos: commit inicial, push de `main` e confirmar remoto.
+- Commit inicial `1cdea0d` foi enviado com sucesso para `origin/main`; branch local acompanha `origin/main`.
